@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 function Header() {
   const navLinks = [
     { label: "A Marca", href: "#about" },
+    { label: "História", href: "#history" },
     { label: "Serviços", href: "#services" },
     { label: "Portfólio", href: "#portfolio" },
     { label: "Contacto", href: "#contact" },

@@ -47,4 +47,10 @@
   .chalk-underline:hover::after {
     width: 100%;
   }
+
+  /* Text Stroke/Outline Effect */
+  .stroke-text {
+    -webkit-text-stroke: 1px var(--color-brand-yellow);
+    color: transparent;
+  }
 }

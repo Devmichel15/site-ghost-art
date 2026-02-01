@@ -5,6 +5,7 @@ import Services from "../Components/Services";
 import Portfolio from "../Components/Portfolio";
 import CTA from "../Components/CTA";
 import Footer from "../Components/Footer";
+import HistoryWords from "../Components/HistoryWords";
 
 function Home() {
   return (
@@ -12,6 +13,7 @@ function Home() {
       <Header />
       <Hero />
       <About />
+      <HistoryWords />
       <Services />
       <Portfolio />
       <CTA />

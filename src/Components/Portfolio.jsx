@@ -5,30 +5,58 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 const works = [
   {
     id: 1,
-    title: "Alma Neon",
-    category: "Casaco Custom",
-    img: "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?q=80&w=1000&auto=format&fit=crop",
+    title: "fernanda carlos",
+    category: "Arte T-Shirt",
+    img: "/product1.jpeg",
     span: "md:col-span-1",
   },
   {
     id: 2,
-    title: "Guerreiro Urbano",
-    category: "Arte em Tela",
-    img: "https://images.unsplash.com/photo-1571172964276-91faaa704e1f?q=80&w=1000&auto=format&fit=crop",
+    title: "Grito Rebelde",
+    category: "Arte T-Shirt",
+    img: "/product2.jpeg",
     span: "md:col-span-2",
   },
   {
     id: 3,
-    title: "Grito Rebelde",
-    category: "Retrato",
-    img: "https://images.unsplash.com/photo-1531256456869-ce942dd6095a?q=80&w=1000&auto=format&fit=crop",
+    title: "Arte-Anime",
+    category: "Arte T-Shirt",
+    img: "/product3.jpeg",
     span: "md:col-span-2",
   },
   {
     id: 4,
-    title: "Pulso da Rua",
-    category: "Mural",
-    img: "https://images.unsplash.com/photo-1499781350541-7783f6c6a0c8?q=80&w=1000&auto=format&fit=crop",
+    title: "Veste Ousadia",
+    category: "Arte T-Shirt",
+    img: "/product4.jpeg",
+    span: "md:col-span-1",
+  },
+  {
+    id: 5,
+    title: "Veste Coragem",
+    category: "Arte T-Shirt",
+    img: "/product5.jpeg",
+    span: "md:col-span-1",
+  },
+  {
+    id: 6,
+    title: "Veste Ghost Arte",
+    category: "Arte T-Shirt",
+    img: "/product6.jpeg",
+    span: "md:col-span-2",
+  },
+  {
+    id: 7,
+    title: "Veste Coragem",
+    category: "Arte T-Shirt",
+    img: "/product7.jpeg",
+    span: "md:col-span-2",
+  },
+  {
+    id: 8,
+    title: "Veste Ghost Arte",
+    category: "Arte T-Shirt",
+    img: "/product8.jpeg",
     span: "md:col-span-1",
   },
 ];
@@ -117,6 +145,7 @@ function Portfolio() {
           ))}
         </div>
       </div>
+      
     </section>
   );
 }

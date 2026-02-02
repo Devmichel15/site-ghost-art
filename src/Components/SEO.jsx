@@ -1,45 +1,19 @@
-import { Helmet } from "react-helmet-async";
+import { useEffect } from "react";
 
 export default function SEO({ title, description, keywords, image, url }) {
   const siteTitle = "Ghost Arts | Arte Urbana em Angola";
   const defaultDescription =
     "Ghost Arts - Especialistas em Arte Urbana, Graffiti e Murais em Angola. Transformamos espaços com arte personalizada e profissional.";
-  const defaultImage = "/logo.jpeg"; // Ensure this image exists in public folder
-  const siteUrl = "https://ghostarts.ao"; // Replace with actual domain
+  // const defaultImage = "/logo.jpeg"; // Assuming usage in simple meta tags if we were to implement them dynamically, but for now just title.
 
-  return (
-    <Helmet>
-      {/* Basic Meta Tags */}
-      <title>{title ? `${title} | ${siteTitle}` : siteTitle}</title>
-      <meta name="description" content={description || defaultDescription} />
-      <meta
-        name="keywords"
-        content={
-          keywords ||
-          "arte urbana, graffiti, angola, murais, decoração, ghost arts"
-        }
-      />
-      <link rel="canonical" href={url ? `${siteUrl}${url}` : siteUrl} />
+  useEffect(() => {
+    // Update Title
+    document.title = title ? `${title} | ${siteTitle}` : siteTitle;
 
-      {/* Open Graph / Facebook */}
-      <meta property="og:type" content="website" />
-      <meta property="og:url" content={url ? `${siteUrl}${url}` : siteUrl} />
-      <meta property="og:title" content={title || siteTitle} />
-      <meta
-        property="og:description"
-        content={description || defaultDescription}
-      />
-      <meta property="og:image" content={image || defaultImage} />
+    // Optional: Update other meta tags dynamically if really needed,
+    // but for a static site/SPA without SSR, these don't get indexed by some crawlers anyway.
+    // The static tags in index.html cover the base case.
+  }, [title]);
 
-      {/* Twitter */}
-      <meta name="twitter:card" content="summary_large_image" />
-      <meta name="twitter:url" content={url ? `${siteUrl}${url}` : siteUrl} />
-      <meta name="twitter:title" content={title || siteTitle} />
-      <meta
-        name="twitter:description"
-        content={description || defaultDescription}
-      />
-      <meta name="twitter:image" content={image || defaultImage} />
-    </Helmet>
-  );
+  return null;
 }

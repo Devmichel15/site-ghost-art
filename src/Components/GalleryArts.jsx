@@ -51,42 +51,42 @@ function GalleryArts() {
         <div className="gallery-item overflow-hidden rounded-lg shadow-lg">
           <img
             src="/product9.jpeg"
-            alt="Art 1"
+            alt="Graffiti colorido em parede urbana de Luanda"
             className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
           />
         </div>
         <div className="gallery-item overflow-hidden rounded-lg shadow-lg">
           <img
             src="/product10.jpeg"
-            alt="Art 2"
+            alt="Mural artístico com rosto feminino estilizado"
             className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
           />
         </div>
         <div className="gallery-item overflow-hidden rounded-lg shadow-lg">
           <img
             src="/product11.jpeg"
-            alt="Art 3"
+            alt="Arte de rua abstrata com cores vibrantes"
             className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
           />
         </div>
         <div className="gallery-item overflow-hidden rounded-lg shadow-lg">
           <img
             src="/product12.jpeg"
-            alt="Art 4"
+            alt="Stencil art em muro de concreto"
             className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
           />
         </div>
         <div className="gallery-item overflow-hidden rounded-lg shadow-lg">
           <img
             src="/product13.jpeg"
-            alt="Art 5"
+            alt="Ilustração urbana de personagem angolano"
             className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
           />
         </div>
         <div className="gallery-item overflow-hidden rounded-lg shadow-lg">
           <img
             src="/product14.jpeg"
-            alt="Art 6"
+            alt="Grafiti lettering estilo wildstyle"
             className="w-full h-full object-cover hover:scale-110 transition-transform duration-500"
           />
         </div>

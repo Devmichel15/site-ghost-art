@@ -63,7 +63,7 @@ function Footer() {
           Reservados.
         </p>
         <p className="font-body text-brand-white/20 text-xs">
-          Feito por <span className="text-brand-yellow"><a href="https://www.instagram.com/dev_angolano1/">@Dev Angolano</a></span>.
+          Feito por <span className="text-brand-yellow"><a href="https://portfolio-michel-cesar.onrender.com/">Michel César</a></span>.
         </p>
       </div>
     </footer>

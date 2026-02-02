@@ -6,6 +6,7 @@ import Portfolio from "../Components/Portfolio";
 import CTA from "../Components/CTA";
 import Footer from "../Components/Footer";
 import HistoryWords from "../Components/HistoryWords";
+import GalleryArts from "../Components/GalleryArts";
 
 function Home() {
   return (
@@ -16,6 +17,7 @@ function Home() {
       <HistoryWords />
       <Services />
       <Portfolio />
+      <GalleryArts />
       <CTA />
       <Footer />
     </div>
